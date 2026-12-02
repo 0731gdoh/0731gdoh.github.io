@@ -272,6 +272,7 @@ Tag.createList = function(a){
   }
   result.LOCALE_ORDER = order;
   labels[TAG_FLAG_NUM.BONUS_A] = ["状態変化/Status Effect", "スキル/Skill", "属性/Attribute", "特殊/Special"];
+  labels[TAG_FLAG_NUM.BONUS_D] = ["", "武器種/Weapon Type", "属性/Attribute", ""];
   labels[TAG_FLAG_NUM.SELF] = labels[TAG_FLAG_NUM.ALLY] = labels[TAG_FLAG_NUM.ENEMY] = ["状態変化/Status Effect", "単発効果/One-Shot Effect", "", "カテゴリ/Category"];
   labels[TAG_FLAG_NUM.STATIC] = ["一般/General", "報酬増加/Bonus Upon Victory", "特攻/Attack Advantage", "特防/Defense Advantage"];
   result.LABELS = labels;
@@ -1187,7 +1188,7 @@ var TAG = Tag.createList(
   ,[894, "大運動祭の巨人王/Rugby-charging King of Giants", "たいうき", "", TAG_TYPE.SKILL]
   ,[895, "スキル封印時防御弱化/Skill Lock Weakened Defense", "すきるふしほ", "被ダメ+2000\n[@$]/Take +2000\n[@$]/スキル封印", TAG_TYPE.IRREMOVABLE_DEBUFF, "被ダメージ加算系"]
   ,[896, "滋養大特攻/Big Advantage vs Nourishment", "しようた", "", TAG_TYPE.IRREMOVABLE_BUFF, "特攻付与系/攻撃増加系", , [TAG_FLAG_NUM.BONUS_A, "滋養", "特攻[2.0]"]]
-  ,[897, "外壁時強化/Outer Wall Strengthening", "かいへしき", "発動率+10%\n[@$]/Skill Rate +10%\n[@$]/外壁", TAG_TYPE.IRREMOVABLE_BUFF, "発動率増加系"]
+  ,[897, "*ヨルムンガンド/Jormungandr", "よ", "発動率+10%\n[@$]/Skill Rate +10%\n[@$]/外壁", TAG_TYPE.IRREMOVABLE_BUFF, "外壁時強化/発動率増加系"]
   ,[898, "ターン開始時クリティカル/Turn Start Critical", "たあくり", "(HPが最大値の時)\n自身に$/(when HP is at max)\n$ on self/CT", TAG_TYPE.IRREMOVABLE_BUFF, "[ターン開始時]"]
   ,[899, "ダメージ後HP激減/Major HP decrease post-damage", "ためこHPけき", "自身に$/$ of self/HP減少", TAG_TYPE.IRREMOVABLE_DEBUFF, "[ダメージ後]"]
   ,[900, "混乱特攻/Advantage vs Confusion", "こんらと", "", TAG_TYPE.IRREMOVABLE_BUFF, "特攻付与系/攻撃増加系", , [TAG_FLAG_NUM.BONUS_A, "混乱", "特攻[1.5]"]]
@@ -1267,7 +1268,7 @@ var TAG = Tag.createList(
   ,[974, "金剛時強化/Adamantine Strengthening", "こんこしき", "", TAG_TYPE.IRREMOVABLE_BUFF]
   ,[975, "*ザオウ/Zao", "さ", "発動率+30%\n[@$]/Skill Rate +30%\n[@$]/金剛", TAG_TYPE.IRREMOVABLE_BUFF, "金剛時強化/発動率増加系"]
   ,[976, "陣形：ワンダーフォーゲル/Mountaineers Formation", "しんけ", "左右1マスと前1マス内に$(1000)&$&$/$(1000), $, and $ on self, 1 square left and right, and 1 square forward/HP回復,CP増加,弱体無効", TAG_TYPE.IRREMOVABLE_BUFF, "[移動フェーズ終了後]"]
-  ,[977, "全弱体特攻/Advantage vs all debuffs", "せんし", "", TAG_TYPE.IRREMOVABLE_BUFF, "特攻付与系/攻撃増加系"]
+  ,[977, "全弱体特攻/Advantage vs all debuffs", "せんしと", "", TAG_TYPE.IRREMOVABLE_BUFF, "特攻付与系/攻撃増加系"]
   ,[978, "全弱体特攻[メリュジーヌ]", "", "", TAG_TYPE.IRREMOVABLE_BUFF, "全弱体特攻/特攻付与系/攻撃増加系", , [TAG_FLAG_NUM.BONUS_A, "すべての解除可能な弱体", "特攻[1.5]"]]
   ,[979, "斬横", "", "", TAG_TYPE.SKIP, "", "斬撃/横一文字"]
   ,[980, "全/All-round", "01", "", TAG_TYPE.ATTRIBUTE]
@@ -1357,4 +1358,8 @@ var TAG = Tag.createList(
   ,[1064, "*プロポーズAR/Proposal AR", "Aふ", "", TAG_TYPE.IRREMOVABLE_BUFF, "愛時強化/HP回復系"]
   ,[1065, "*奇跡AR/Wildest AR", "Aき", "", TAG_TYPE.IRREMOVABLE_BUFF, "愛時強化/発動率増加系"]
   ,[1066, "メテオピース獲得率アップ/Increase drop rate of Meteor Piece", "めて", "", TAG_TYPE.REWARD]
+  ,[1067, "全弱体大特攻", "せんした", "", TAG_TYPE.IRREMOVABLE_BUFF, "特攻付与系/攻撃増加系", , [TAG_FLAG_NUM.BONUS_A, "すべての解除可能な弱体", "特攻[2.0]"]]
+  ,[1068, "外壁時強化/Outer Wall Strengthening", "かいへしき", "", TAG_TYPE.IRREMOVABLE_BUFF]
+  ,[1069, "*マルコシアス/Marchosias", "ま", "被ダメx0.4\n[@$]/Take 0.4x\n[@$]/外壁", TAG_TYPE.IRREMOVABLE_BUFF, "外壁時強化/防御増加系"]
+  ,[1070, "退場時周囲1マスHP回復", "たいしよしゆ", "周囲1マスに$/$ of 1 square in all directions/HP回復", TAG_TYPE.IRREMOVABLE_BUFF, "[退場時]"]
 ]);

@@ -114,9 +114,11 @@ var VARIANT = Variant.createList(
   ,["ブライダル・ブートキャンプ！", "婚活26/Wedding26"]
   ,["夢の島の灯籠祭", "夢島26/Lantern26"]
   ,["転生したら夏のマモノでした！？", "転生26/Reincarnation26"]
+  ,["本編第17章/Main Story Chapter 17", "17章26/Ch.1726"]
   ,"スロット/Slot"
   ,["[1枚目]/[1st Variant]", , 1]
   ,["[2枚目]/[2nd Variant]", , 2]
   ,["[3枚目]/[3rd Variant]", , 3]
   ,["[4枚目]/[4th Variant]", , 4]
+  ,["[5枚目]/[5th Variant]", , 5]
 ]);
