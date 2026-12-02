@@ -681,7 +681,7 @@ select:disabled .weapon::before {
       font-size: small;
       background-color: var(--bgcolor-picker);
       margin: 0.2rem;
-      padding: 0;
+      padding: 1px;
       border-radius: 1rem;
       color: var(--color);
       border-color: var(--color-ms);

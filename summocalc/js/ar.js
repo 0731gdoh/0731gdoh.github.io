@@ -338,6 +338,7 @@ var AR = Record.createList(
   ,[164, "公安外事課、夜明け前/Security Police Foreign Affairs Division, Before Dawn/こうあんがいじか、よあけまえ", true, ["p闘志/種獲得率アップ", "p闘志", ""], 5, 350, EQUIP.RARE1|EQUIP.RARE2, 0, EQUIP.SLASH|EQUIP.BLOW, "", ["", "", "公安"], "@マサノリ"]
   ,[165, "スクールベルは夜に鳴る/スクールベルは夜に鳴る/すくーるべるはよるになる", true, ["獲得コインアップ/b集中", "", ""], 5, 350, 0, EQUIP.ALLROUND|EQUIP.WOOD, 0, "", ["", "水道帳", ""], "@イゴーロナク"]
   ,[167, "叶わぬ夢を、叶える奇跡を/Wildest Dream Made Real/かなわぬゆめを、かなえるきせきを", true, ["メテオピース獲得率アップ/j愛時強化[奇跡AR]", "", ""], 4, 0, EQUIP.ANY, 0, 0, "", 0, "@サロモンくん"]
+  ,[168, "思えば遠くの十合目/A Long Climb Indeed/おもえばとおくのじゅうごうめ", false, ["獲得コインアップ/ba根性", "", ""], 4, 200, EQUIP.ANY, 0, 0, "", 0, "@モリタカ"]
   ,[1001, "開拓の誓い/Vow of Resurrection/かいたくのちかい", false, ["恐怖x", "pCP増加", ""], 5, 100, 0, EQUIP.NETHER, 0, "主人公/@シロウ", 0, ""]
   ,[1002, "無窮の誓い/Vow of Infinitude/むきゅうのちかい", false, ["マヒx/tCT", "", ""], 5, 400, 0, EQUIP.AETHER, 0, "主人公/@ケンゴ", 0, ""]
   ,[1003, "豊穣の誓い/Vow of Abundance/ほうじょうのちかい", false, ["pHP回復/告死x", "", ""], 5, 0, 0, EQUIP.WOOD, 0, "主人公/@リョウタ", 0, ""]
